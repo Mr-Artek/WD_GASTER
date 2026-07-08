@@ -1,0 +1,93 @@
+.skills {
+    width: 100%;
+    height: auto;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: var(--color-bg-secondary);
+}
+
+.skills_content {
+    width: 445px;
+}
+
+.skill {
+    position: relative;  
+    padding-bottom: 24px; 
+}
+
+.skill::before {
+    content: " ";
+    width: 350px;
+    height: 4px;
+    background-color: #c4c4c4;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.skill_1::after {
+    content: " ";
+    width: 100px;
+    height: 4px;
+    background-color: #34547a;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.skill_2::after {
+    content: " ";
+    width: 125px;
+    height: 4px;
+    background-color: #34547a;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.skill_3::after {
+    content: " ";
+    width: 100px;
+    height: 4px;
+    background-color: #34547a;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.skills_media_image {
+    width: 550px;
+    height: 450px;
+}
+
+@media (max-width: 450px) {
+    .skill{
+        flex-wrap: wrap;
+        height: auto;
+        padding: 40px 0;
+        justify-content: center;
+    }
+    .skills_media_image{
+        width: 90%;
+    }
+
+    .skill_1::after{
+        width: 50%;
+    }
+    .skill_2::after{
+        width: 60%;
+    }
+    .skill_3::after{
+        width: 30%;
+    }
+    .skill::before{
+        width: 200%;
+    }
+
+    .skills_media{
+        text-align: center;
+    }
+}

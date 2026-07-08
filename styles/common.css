@@ -1,0 +1,39 @@
+:root {
+	--color-bg-primary: #eeeff1;
+	--color-bg-secondary: #FFFFFF;
+	--color-bg-tertiary: #34547A;
+}
+
+
+body {
+    width: 100%;
+	margin: 0;
+    background-color: #EEEFF1;
+}
+
+.heading-primary {
+    font-family: Roboto;
+	font-style: normal;
+	font-weight: 500;
+	font-size: 48px;
+	line-height: 79px;
+	color: #000000;
+}
+
+.heading-secondary {
+        font-family: Roboto;
+	font-style: normal;
+	font-weight: 500;
+	font-size: 48px;
+	line-height: 79px;
+	color: #000000;
+}
+
+.text {
+        font-family: Roboto;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	line-height: 26x;
+	color: #727272;
+}

@@ -1,0 +1,116 @@
+.modal {
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 110;
+}
+
+.modal_content {
+    padding: 20px;
+    margin: 7% auto;
+    width: 70%;
+    background-color: #eeeff1;
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 1s;
+}
+
+.close {
+    font-family: Revalia;
+    font-size: 48px;
+    color: #34547A;
+    float: right;
+}
+
+.send_form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal_title {
+    font-family: Roboto;
+    font-style: normal;
+    width: 500;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 4;
+    text-align: center;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.send_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form1_formStyle {
+    font-family: Roboto;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 23px;
+	color: #5F5D5D;
+    background-color: white;
+    border: 0;
+    padding: 17px 20px;
+    margin: 20px;
+}
+
+.form2_formStyle {
+    font-family: Roboto;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 23px;
+	color: #5F5D5D;
+    background-color: white;
+    border: 0;
+    padding: 17px 20px;
+}
+
+.form3_formStyle {
+    font-family: Roboto;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	line-height: 10px;
+    width: 380px;
+	color: #5F5D5D;
+    background-color: white;
+    border: 0;
+    padding: 17px 20px;
+}
+
+.Send_Button {
+    width: 190px;
+    height: 55px;
+    border: 0;
+    background-color: #34547A;
+    font-family: Roboto;
+    font-style: normal;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 23px;
+    text-align: center;
+    letter-spacing: 0.15em;
+    color: #FFFFFF;
+    padding: 20px 19px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 450px) {
+    .send_wrapper{
+        width: 90%;
+        margin-top: 10px;
+    }
+}

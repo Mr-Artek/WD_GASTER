@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>здесь был гастер</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Revalia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/common.css">
+    <link rel="stylesheet" href="styles/Header.css">
+    <link rel="stylesheet" href="styles/intro.css">
+    <link rel="stylesheet" href="styles/about.css">
+    <link rel="stylesheet" href="styles/projects.css">
+    <link rel="stylesheet" href="styles/skills.css">
+    <link rel="stylesheet" href="styles/process.css">
+    <link rel="stylesheet" href="styles/want_site.css">
+    <link rel="stylesheet" href="styles/gallery.css">
+    <link rel="stylesheet" href="lib/lightzoom/style.css">
+    <link rel="stylesheet" href="styles/modal.css">
+    <link rel="stylesheet" href="styles/footer.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_wrapper">
+            <h1 id="header_heading" class="header-title">WD</h1>
+            <div class="header-menu">
+                <a href="#intro" class="menu_item">ГЛАВНАЯ</a>
+                <a href="#skills" class="menu_item">СКИЛЫ</a>
+                <a href="#process" class="menu_item">ПРОЦЕССЫ</a>
+                <a href="#contact" class="menu_item">КОНТАКТЫ</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="intro" id="intro">
+            <div class="intro_media">
+                <img src="resources/intro_logo.svg" alt="Логотип" class="intro_media__logo">
+            </div>
+            <div class="intro_content">
+                <h2 id="intro_heading" class="heading-primary">Дизайн и верстак</h2>
+                <p class="text">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum
+                    является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+                <button id="myButton" class="my_button">НАПИСАТЬ МНЕ</button>
+            </div>
+        </section>
+        <section class="projects">
+            <img src="resources/projects.svg" alt="ghjtrns">
+            <img src="resources/projects.svg" alt="ghjtrns">
+            <img src="resources/projects.svg" alt="ghjtrns">
+            <img src="resources/projects.svg" alt="ghjtrns">
+            <img src="resources/projects.svg" alt="ghjtrns">
+            <img src="resources/projects.svg" alt="ghjtrns">
+        </section>
+        <section class="about">
+            <h2 class="heading-secondary">Обо мне</h2>
+            <p class="text">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum
+                является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+        </section>
+        <section class="skills" id="skills">
+            <div class="skills_content">
+                <h2 class="heading_secondary">Мои навыки</h2>
+                <p class="skill skill_1 text">Blender</p>
+                <p class="skill skill_2 text">Unity</p>
+                <p class="skill skill_3 text">Unreal Engine</p>
+            </div>
+            <div class="skills_media">
+                <img src="resources/my_photo.svg" alt="Фотография автора" class="skills_media_image">
+            </div>
+        </section>
+        <section class="process" id="process">
+            <div class="process_content">
+                <h1 class="heading-secondary">Как я работаю</h1>
+                <p class="text">eeeeeeeeeeeeeeeeeeeeeeeeee</p>
+            </div>
+            <video controls muted preload="metadata" poster="resources/poster.png" class="process_video">
+                <source src="resources/verstka.mp4">
+            </video>
+        </section>
+        <section class="gallery">
+            <div class="gallery">
+                <div class="gallery_str">
+                    <a href="resources/gallery1.png" class="lightzoom">
+                        <img src="resources/gallery1.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery2.png" class="lightzoom">
+                        <img src="resources/gallery2.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery1.png" class="lightzoom">
+                        <img src="resources/gallery1.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery2.png" class="lightzoom">
+                        <img src="resources/gallery2.png" class="gallery_img">
+                    </a>
+                </div>
+                <div class="gallery_str">
+                    <a href="resources/gallery2.png" class="lightzoom">
+                        <img src="resources/gallery2.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery1.png" class="lightzoom">
+                        <img src="resources/gallery1.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery2.png" class="lightzoom">
+                        <img src="resources/gallery2.png" class="gallery_img">
+                    </a>
+                    <a href="resources/gallery1.png" class="lightzoom">
+                        <img src="resources/gallery1.png" class="gallery_img">
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="contact">
+            <div id="myModal" class="modal">
+                <div id="modalContent" class="modal_content">
+                    <div id="myClose" class="close">&times;</div>
+                    <div class="send_wrapper">
+                    <h1 class="modal_title">
+                        Хотите веб-сайт?
+                        </h1>
+                        <form action="send_mail.php" method="POST">
+                            <div class="send_form">
+                                <div>
+                                    <input name="form1" class="form1_formStyle" type="text" placeholder="Ваше имя">
+                                    <input name="form2" class="form2_formStyle" type="email" placeholder="Ваш e-mail">
+                                </div>
+                                <textarea name="form3" cols="30" rows="10" class="form3_formStyle" placeholder="сообщение"></textarea>
+                                <button class="Send_Button">ОТПРАВИТЬ</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrapper" id="contact">
+            <div class="left">
+                <h2>W.D.Гастер</h2>
+                <p>©666 все права пойдут на взрыв хомтауна</p>
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="right">
+                <a href="resources/79c315509d714f25c500ede412d38de7.jpg" class="norm"></a><img src="resources/79c315509d714f25c500ede412d38de7.jpg" alt="">
+                <img src="resources/i (5).webp" alt="гастер исчез со смешным звуком" class="gaster">
+            </div>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"
+        integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="lib/lightzoom/lightzoom.js"></script>
+    <script>
+        $('.lightzoom').lightzoom({
+            speed: 400,
+            viewTitle: true,
+            isWindowClickClosing: true,
+        })
+    </script>
+    <script src="scripts/main.js"></script>
+    
+</body>
+
+</html>

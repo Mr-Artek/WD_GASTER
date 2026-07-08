@@ -1,0 +1,13 @@
+.gallery_img {
+    width: 100%;
+}
+
+.gallery_str {
+    display: flex;
+    width: 100%;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+}
